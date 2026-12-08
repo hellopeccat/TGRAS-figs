@@ -1,0 +1,59 @@
+module	module_name	subgroup_name	group_name
+CUST01	Denitrification	Denitrification	Nitrogen_fixation_and_removal
+CUST02	Nitrate assimilation	Nitrate/nitrite assimilation	Nitrogen_fixation_and_removal
+CUST05	Sulfide oxidation	Sulfide oxidation	Sufur_removal
+CUST08	Nitrification	Nitrification	Nitrogen_fixation_and_removal
+CUST18	Polyphosphate biosynthesis	Polyphosphate biosynthesis	EBPR_associated
+CUST19	Polyphosphate degradation	Polyphosphate degradation	EBPR_associated
+M00175	Nitrogen fixation	Nitrogen fixation	Nitrogen_fixation_and_removal
+M00001	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	Glycolysis	Central metabolism
+M00002	Glycolysis, core module involving three-carbon compounds	Glycolysis	Central metabolism
+M00004	Pentose phosphate pathway (Pentose phosphate cycle)	Pentose phosphate pathway	Central metabolism
+M00006	Pentose phosphate pathway, oxidative phase, glucose 6P => ribulose 5P	Pentose phosphate pathway	Central metabolism
+M00007	Pentose phosphate pathway, non-oxidative phase, fructose 6P => ribose 5P	Pentose phosphate pathway	Central metabolism
+M00580	Pentose phosphate pathway, archaea, fructose 6P => ribose 5P	Pentose phosphate pathway	Central metabolism
+M00009	Citrate cycle (TCA cycle, Krebs cycle)	Citrate cycle	Central metabolism
+M00010	Citrate cycle, first carbon oxidation, oxaloacetate => 2-oxoglutarate	Citrate cycle	Central metabolism
+M00011	Citrate cycle, second carbon oxidation, 2-oxoglutarate => oxaloacetate	Citrate cycle	Central metabolism
+M00143	NADH-quinone oxidoreductase	Complex I	ETC
+M00144	NADH dehydrogenase (ubiquinone)	Complex I	ETC
+M00145	NAD(P)H:quinone oxidoreductase	Complex I	ETC
+M00148	Succinate dehydrogenase (ubiquinone)	Complex II	ETC
+M00149	Succinate dehydrogenase	Complex II	ETC
+M00150	Fumarate reductase	Complex II	ETC
+M00151	Cytochrome bc1 respiratory unit	Complex III	ETC
+M00152	Cytochrome bc1 complex	Complex III	ETC
+M00153	Cytochrome bd ubiquinol oxidase	Complex III/IV-high affinity	ETC
+M00154	Cytochrome c oxidase	Complex IV-low affinity	ETC
+M00155	Cytochrome c oxidase, prokaryotes	Complex IV-low affinity	ETC
+M00156	Cytochrome c oxidase, cbb3-type	Complex IV-high affinity	ETC
+M00157	F-type ATPase, prokaryotes and chloroplasts	Complex V	ETC
+M00159	V/A-type ATPase, prokaryotes	Complex V	ETC
+M00176	Assimilatory sulfate reduction	Assimilatory sulfate reduction	Sufur_removal
+M00356	Methanogenesis, methanol => methane	methanol => methane	Other_methanogenesis
+M00357	Methanogenesis, acetate => methane	acetate => methane	Other_methanogenesis
+M00377	Reductive acetyl-CoA pathway	Acetogenesis	Carbon_dioxide_fixation
+M00416	Cytochrome aa3-600 menaquinol oxidase	Complex IV-low affinity	ETC
+M00417	Cytochrome o ubiquinol oxidase	Complex IV-low affinity	ETC
+M00530	DNRA	DNRA	Nitrogen_fixation_and_removal
+M00563	Methanogenesis, methylamine/dimethylamine/trimethylamine => methane	methylamine/dimethylamine/trimethylamine => methane	Other_methanogenesis
+M00567	Methanogenesis, CO2 => methane	Methanogenesis	Carbon_dioxide_fixation
+M00579	Phosphate acetyltransferase-acetate kinase pathway	Acetogenesis	Carbon_dioxide_fixation
+M00595	Thiosulfate oxidation by SOX complex, thiosulfate => sulfate	Thiosulfate oxidation	Sufur_removal
+M00596	Dissimilatory sulfate reduction	Dissimilatory sulfate reduction	Sufur_removal
+M00854	Glycogen biosynthesis	Glycogen biosynthesis	EBPR_associated
+M00178	Ribosome, bacteria	Bacteria	Ribosome
+M00179	Ribosome, archaea	Archaea	Ribosome
+M00639	Multidrug resistance, efflux pump MexCD-OprJ	Efflux pump	Efflux_pump
+M00641	Multidrug resistance, efflux pump MexEF-OprN	Efflux pump	Efflux_pump
+M00642	Multidrug resistance, efflux pump MexJK-OprM	Efflux pump	Efflux_pump
+M00643	Multidrug resistance, efflux pump MexXY-OprM	Efflux pump	Efflux_pump
+M00649	Multidrug resistance, efflux pump AdeABC	Efflux pump	Efflux_pump
+M00696	Multidrug resistance, efflux pump AcrEF-TolC	Efflux pump	Efflux_pump
+M00698	Multidrug resistance, efflux pump BpeEF-OprC	Efflux pump	Efflux_pump
+M00702	Multidrug resistance, efflux pump NorB	Efflux pump	Efflux_pump
+M00704	Tetracycline resistance, efflux pump Tet38	Efflux pump	Efflux_pump
+M00705	Multidrug resistance, efflux pump MepA	Efflux pump	Efflux_pump
+M00714	Multidrug resistance, efflux pump QacA	Efflux pump	Efflux_pump
+M00718	Multidrug resistance, efflux pump MexAB-OprM	Efflux pump	Efflux_pump
+M00769	Multidrug resistance, efflux pump MexPQ-OpmE	Efflux pump	Efflux_pump
