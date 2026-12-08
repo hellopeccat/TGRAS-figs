@@ -34,7 +34,7 @@ This contains the scripts of data visualization for the manuscript "Active micro
 
 **FigS7_iTOL/** provides the iTOL annotation files for Fig. S7.
 
-**FigS8BC.R**, **Heatmap.R**, and **Heatmap_genes.R** generate the pathway completeness, gene presence, and metabolic trait heatmaps of Fig. S8.
+**FigS8BC.R** generate the pathway completeness, gene presence, and metabolic trait heatmaps of Fig. S8.
 
 ### Figure 4
 
