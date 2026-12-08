@@ -117,7 +117,7 @@ p_box <- ggplot(plot_df, aes(x = Group, y = Ratio, fill = Group)) +
 view_plot <- p_box + canvas(width = 4.5, height = 5)
 print(view_plot)
 
-ggsave("Fig6b_boxplot.pdf", plot = p_box, width = 4.5, height = 5)
+ggsave("Fig5b_boxplot.pdf", plot = p_box, width = 4.5, height = 5)
 
 n_features_concerned <- 97
 n_features_overall <- 82508
@@ -212,5 +212,5 @@ p2 <- ggplot(overall_data, aes(x = distance, color = group, fill = group)) +
 view_plot <- p1 + canvas(width = 7, height = 3.5)
 print(view_plot)
 
-ggsave("Fig6c_concerned_density.pdf", plot = p1, width = 7, height = 3.5)
-ggsave("Fig6c_overall_density.pdf", plot = p2, width = 7, height = 3.5)
+ggsave("Fig5c_concerned_density.pdf", plot = p1, width = 7, height = 3.5)
+ggsave("Fig5c_overall_density.pdf", plot = p2, width = 7, height = 3.5)
