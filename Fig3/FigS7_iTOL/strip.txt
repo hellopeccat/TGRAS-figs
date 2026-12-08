@@ -1,0 +1,33 @@
+DATASET_COLORSTRIP
+SEPARATOR COMMA
+DATASET_LABEL,multi ID matching example
+COLOR,#00ff00
+
+COLOR_BRANCHES,1
+BORDER_WIDTH,1
+BORDER_COLOR,#0000ff
+SHOW_STRIP_LABELS,1
+STRIP_LABEL_POSITION,top
+STRIP_LABEL_COLOR,#000000
+STRIP_LABEL_OUTLINE,0.5
+DATA
+Poly-P accumulation,#CD4A01,P
+Poly-P degradation,#CD4A01
+Glycogen biosynthesis,#E7AA00
+Acetogenesis,#E7AA00
+Methanogenesis,#E7AA00,C
+Sulfide oxidation,#4570A0
+Thiosulfate oxidation,#4570A0
+Dissimilatory sulfate reduction,#4570A0
+Assimilatory sulfate reduction,#4570A0
+Sulfur disproportionation,#4570A0
+Thiosulfate disproportionation,#4570A0,S
+Denitrification,#1A9F77,N
+Partial denitrification missing NOR and NOS,#1A9F77
+Potential non-denitrifying N2O reduction,#1A9F77
+Nitrate/nitrite assimilation,#1A9F77
+DNRA,#1A9F77
+Nitrogen fixation,#1A9F77
+Anammox,#1A9F77
+Nitrification,#1A9F77
+Nitrifier denitrification,#1A9F77
