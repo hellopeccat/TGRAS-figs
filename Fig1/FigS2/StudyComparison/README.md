@@ -49,14 +49,14 @@ filter_aerobes.py
 Retain runs of potential WWTP source
 
 ```
-filter_WTTPs.py
+filter_WWTPs.py
 ```
 
 Filtered SRA Run lists- 1,170 and 6,301 runs, respectively  
 
 ```
 SRA_filtered_aerobes_all.txt 
-SRA_filtered_WTTPs_all.txt
+SRA_filtered_WWTPs_all.txt
 ```
 
 #### Manual examination of the resulting filtered lists
@@ -65,7 +65,7 @@ This is first relied on the information of  publications on the NCBI BioProject.
 
 ```
 SraRunTable_metaG_manual_aerobes.xlsx
-SraRunTable_metaG_manual_WTTPs.xlsx
+SraRunTable_metaG_manual_WWTPs.xlsx
 # summary
 SraRun_metaG_summary_list.xlsx
 ```
