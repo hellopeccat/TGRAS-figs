@@ -4,7 +4,7 @@
 
 Four recently pubulished databases associated with activated sludge microbiomes were downloaded for comparison. They were selected mainly by following reasons:
 
-1. They encompass plentiful assembled MAGs from full-scale WTTPs readily for comparison
+1. They encompass plentiful assembled MAGs from full-scale WWTPs readily for comparison
 2. The samples span other countries/regions, providing a extension of our study to examine the spatial biodiversity of activated sludge microbiomes in the larger scale 
 
 The references are listed below:
